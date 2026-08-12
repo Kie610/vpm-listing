@@ -1,21 +1,22 @@
 {
-    "name": "Kie VPM Listing",
-    "id": "com.kie.vpm",
-    "url": "https://kie610.github.io/vpm-listing/index.json",
-    "author": {
-        "name": "Kie",
-        "email": "64377537+Kie610@users.noreply.github.com",
-        "url": "https://github.com/Kie610"
-    },
-    "description": "Kie's VRChat tools and gimmicks",
-    "infoLink": {
-        "url": "https://github.com/Kie610/vpm-listing",
-        "text": "View on GitHub"
-    },
-    "bannerUrl": "banner.png",
-    "githubRepos": [
-        "Kie610/kie-mergeable-toggle",
-        "Kie610/kie-aps-gate"
-    ],
-    "packages": []
+  "name": "Kie VPM Listing",
+  "id": "com.kie.vpm",
+  "url": "https://kie610.github.io/vpm-listing/index.json",
+  "author": {
+    "name": "Kie",
+    "email": "64377537+Kie610@users.noreply.github.com",
+    "url": "https://github.com/Kie610"
+  },
+  "description": "Kie's VRChat tools and gimmicks",
+  "infoLink": {
+    "url": "https://github.com/Kie610/vpm-listing",
+    "text": "View on GitHub"
+  },
+  "bannerUrl": "banner.png",
+  "githubRepos": [
+    "Kie610/kie-mergeable-toggle",
+    "Kie610/kie-aps-gate",
+    "Kie610/kie-apl-menu-target"
+  ],
+  "packages": []
 }
