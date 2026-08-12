@@ -14,7 +14,8 @@
     },
     "bannerUrl": "banner.png",
     "githubRepos": [
-        "Kie610/mergeable-toggle"
+        "Kie610/kie-mergeable-toggle",
+        "Kie610/kie-aps-gate"
     ],
     "packages": []
 }
