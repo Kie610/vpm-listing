@@ -30,7 +30,7 @@ Kie の VPM listing（`com.kie.vpm`）のリポジトリ。**ここは配信の�
 
 - **公開パッケージだけを載せる。** kieBitPack（`com.kie.kie-bit-pack`）は有償・再配布禁止で
   リポジトリもプライベートなので、**ここへ登録しない**（2026-08-18 決定）
-- 収録先リポジトリに Release が無いと、その分は listing に出ない
+- 収録先リポジトリに Release が無いと、その分は listing に表示されない
 
 ## Safety and truth
 

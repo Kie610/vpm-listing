@@ -10,7 +10,7 @@ goal: 公開パッケージの VPM listing を配信する
 ## State
 
 complete:
-- C: `source.json` へ 3 リポジトリを登録済み — Kie610/kie-mergeable-toggle, Kie610/kie-aps-gate, Kie610/kie-apl-menu-target
+- C: `source.json` へ 3 つのリポジトリを登録済み — Kie610/kie-mergeable-toggle, Kie610/kie-aps-gate, Kie610/kie-apl-menu-target
 - C: GitHub Pages で https://kie610.github.io/vpm-listing/index.json を配信
 
 verified:
