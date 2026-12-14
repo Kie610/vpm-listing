@@ -16,7 +16,8 @@
   "githubRepos": [
     "Kie610/kie-mergeable-toggle",
     "Kie610/kie-aps-gate",
-    "Kie610/kie-apl-menu-target"
+    "Kie610/kie-apl-menu-target",
+    "Kie610/kie-koi-menu-target"
   ],
   "packages": []
 }
